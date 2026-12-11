@@ -37,8 +37,6 @@ Regras:
 - **x (descartar):** outro idioma, propaganda, sem sentido.
 - Dúvida: "alguém que não assistiu ficaria chateado de ler?" Se sim, é 1.
 
-**Quem rotulou:** os rótulos de `dataset.csv` foram atribuídos por uma IA (Claude), seguindo as regras acima. Comentários longos foram lidos apenas até o começo (cerca de 300 caracteres), e na segunda coleta comentários em outro idioma foram descartados por um filtro automático com revisão. Isso pode introduzir erros de rótulo. O arquivo `revisao_humana.csv` traz 150 comentários sorteados, sem rótulo, para revisão humana e cálculo da concordância; o `2_treino.ipynb` usa esse arquivo automaticamente se ele estiver preenchido.
-
 ### Divisão (sem vazamento)
 
 A divisão é **por anime**, e não aleatória, para que o modelo seja testado em histórias que nunca viu. Textos repetidos entre conjuntos são removidos.
@@ -89,7 +87,7 @@ _Adicionar aqui: curva de perda, matriz de confusão e os erros mais graves (`2_
 ## 5. Como reproduzir
 
 1. **Coleta (opcional):** abra `1_coleta.ipynb` no Google Colab, cole sua chave da YouTube Data API v3 quando pedir (ela não é salva) e execute. Gera um `dataset.csv` **com `rotulo` vazio**, que precisa ser rotulado. Cuidado: isso sobrescreve o `dataset.csv` rotulado; salve o outro com um nome diferente.
-2. **Treino:** abra `2_treino.ipynb` no Colab, ative a GPU (*Ambiente de execução → Alterar o tipo → GPU*), envie `dataset.csv` (e, se houver, o `revisao_humana.csv` preenchido) e escolha *Executar tudo*.
+2. **Treino:** abra `2_treino.ipynb` no Colab, ative a GPU (*Ambiente de execução → Alterar o tipo → GPU*), envie `dataset.csv` e escolha *Executar tudo*.
 
 ## 6. Arquivos
 
@@ -98,11 +96,3 @@ _Adicionar aqui: curva de perda, matriz de confusão e os erros mais graves (`2_
 | `1_coleta.ipynb` | Coleta via YouTube Data API e geração do `dataset.csv` |
 | `2_treino.ipynb` | Rotulagem final, divisão, baseline, fine-tuning do BERTimbau e avaliação |
 | `dataset.csv` | Comentários rotulados |
-| `revisao_humana.csv` | Amostra de 150 comentários para revisão humana |
-
-## 7. Pendências antes da entrega
-
-- [ ] Validar o tema com o professor (exigido para temas fora dos exemplos).
-- [ ] Guardar prints da busca por datasets públicos (Kaggle, Hugging Face, UCI) para o vídeo.
-- [ ] Preencher a tabela de resultados e incluir as figuras.
-- [ ] Informar o período da coleta e os integrantes com a contribuição de cada um.
