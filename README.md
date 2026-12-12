@@ -75,7 +75,6 @@ Usamos só o texto público dos comentários. **Não salvamos nomes, perfis ou i
 | TF-IDF + MLP (referência) | 0,631 | — |
 | **BERTimbau** | _preencher após o treino_ | _preencher_ |
 
-_Adicionar aqui: curva de perda, matriz de confusão e os erros mais graves (`2_treino.ipynb` gera tudo)._
 
 ### Limitações
 
@@ -86,8 +85,8 @@ _Adicionar aqui: curva de perda, matriz de confusão e os erros mais graves (`2_
 
 ## 5. Como reproduzir
 
-1. **Coleta (opcional):** abra `1_coleta.ipynb` no Google Colab, cole sua chave da YouTube Data API v3 quando pedir (ela não é salva) e execute. Gera um `dataset.csv` **com `rotulo` vazio**, que precisa ser rotulado. Cuidado: isso sobrescreve o `dataset.csv` rotulado; salve o outro com um nome diferente.
-2. **Treino:** abra `2_treino.ipynb` no Colab, ative a GPU (*Ambiente de execução → Alterar o tipo → GPU*), envie `dataset.csv` e escolha *Executar tudo*.
+1. **Coleta (opcional):** abra `coleta.ipynb` no Google Colab, cole sua chave da YouTube Data API v3 quando pedir (ela não é salva) e execute. Gera um `dataset.csv` **com `rotulo` vazio**, que precisa ser rotulado. Cuidado: isso sobrescreve o `dataset.csv` rotulado. Salve o outro com um nome diferente.
+2. **Treino:** abra `treino.ipynb` no Colab, ative a GPU (*Ambiente de execução → Alterar o tipo → GPU*), envie `dataset.csv` e escolha *Executar tudo*.
 
 ## 6. Arquivos
 
