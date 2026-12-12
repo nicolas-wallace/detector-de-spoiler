@@ -81,7 +81,7 @@ Usamos só o texto público dos comentários. **Não salvamos nomes, perfis ou i
 - Poucos spoilers no total (442), e o conjunto de validação tem só 38.
 - Rótulos feitos por IA, sem revisão humana completa.
 - Spoiler depende de contexto que o comentário nem sempre traz (ex.: "ele finalmente morreu" sem dizer quem).
-- Só comentários em português, de vídeos de reação e análise; pode não generalizar para outras plataformas.
+- Só comentários em português, de vídeos de reação e análise, pode não generalizar para outras plataformas.
 
 ## 5. Como reproduzir
 
